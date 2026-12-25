@@ -13,9 +13,9 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- ── Navigation ── -->
-<nav class="site-nav" role="navigation" aria-label="Main navigation">
+<nav class="site-nav" aria-label="Main navigation">
   <div class="nav-inner">
     <a href="index.html" class="logo">Mycelia</a>
     <ul class="nav-links">
@@ -28,184 +28,71 @@
   </div>
 </nav>
 
-<!-- ── Hero ── -->
-<header class="hero">
-  <h1>
-    Mycelia
-    <span>The Underground Network</span>
-  </h1>
-  <p class="tagline">Guide a living fungal network beneath the forest floor. Grow, connect, and sustain an entire ecosystem — one thread at a time.</p>
-  <div class="cta-group">
-    <a href="#screenshots" class="btn-primary">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-      View Screenshots
-    </a>
-    <a href="#features" class="btn-secondary">Learn More</a>
-  </div>
-</header>
-
-<!-- ── Highlights Strip ── -->
-<div class="highlights">
-  <div class="highlight-item">
-    <div class="highlight-number">60+</div>
-    <div class="highlight-label">Levels</div>
-  </div>
-  <div class="highlight-item">
-    <div class="highlight-number">5</div>
-    <div class="highlight-label">Biomes</div>
-  </div>
-  <div class="highlight-item">
-    <div class="highlight-number">9</div>
-    <div class="highlight-label">Mushroom Species</div>
-  </div>
-  <div class="highlight-item">
-    <div class="highlight-number">15</div>
-    <div class="highlight-label">Achievements</div>
-  </div>
-  <div class="highlight-item">
-    <div class="highlight-number">0</div>
-    <div class="highlight-label">Ads</div>
+<main id="main">
+<div class="hero">
+  <div class="strata" aria-hidden="true"><div class="ground"></div><div class="topsoil"></div></div>
+  <div class="hero-in">
+    <header class="sky">
+      <h1>Mycelia <span>The Underground Network</span></h1>
+      <p class="tagline">Guide a living fungal network beneath the forest floor.</p>
+    </header>
+    <div class="screen">
+      <svg class="net l" viewBox="0 0 700 90" aria-hidden="true"><path d="M700 60Q694 57 671 56Q652 52 644 51Q623 43 618 50Q605 34 581 45Q583 45 560 34"/><path d="M560 34Q541 27 537 40Q515 36 509 35Q494 51 474 47Q469 52 456 54Q442 50 430 56"/><path d="M430 56Q423 57 413 59Q387 39 375 39Q371 39 357 36Q330 30 334 38Q320 28 300 26"/><path d="M300 26Q279 31 283 29Q254 30 253 31Q228 33 230 45Q214 37 189 37Q184 47 170 50"/><path d="M170 50Q150 51 138 50Q126 40 111 41Q101 47 100 43Q85 39 61 32Q46 41 40 30"/><path class="f" d="M646 50Q637 51 635 59Q633 65 627 69Q621 81 617 82"/><path class="f" d="M496 45Q502 54 496 53Q503 66 499 65Q500 78 505 79"/><path class="f" d="M345 36Q352 37 345 39Q355 48 356 49Q354 52 358 59"/><path class="f" d="M224 40Q216 41 207 50Q193 47 194 49Q180 51 172 58"/><path class="f" d="M122 43Q123 52 113 50Q115 52 113 62Q104 60 106 69"/><circle class="h" cx="560" cy="34" r="8"/><circle class="k" cx="560" cy="34" r="2.4"/><circle class="h" cx="430" cy="56" r="8"/><circle class="k" cx="430" cy="56" r="2.4"/><circle class="h" cx="300" cy="26" r="8"/><circle class="k" cx="300" cy="26" r="2.4"/><circle class="h" cx="170" cy="50" r="8"/><circle class="k" cx="170" cy="50" r="2.4"/><circle class="h" cx="40" cy="30" r="8"/><circle class="k" cx="40" cy="30" r="2.4"/></svg><svg class="net r" viewBox="0 0 420 90" aria-hidden="true"><path d="M0 84Q20 72 31 80Q40 70 50 69Q61 70 81 55Q88 64 103 59Q115 49 120 48"/><path d="M120 48Q140 48 149 59Q160 56 177 62Q187 49 196 60Q218 65 227 71Q235 68 250 66"/><path d="M250 66Q271 55 281 58Q297 55 315 43Q325 50 335 48Q346 37 378 33Q388 28 400 30"/><path class="f" d="M44 71Q50 77 60 85Q72 90 74 90Q89 94 93 100"/><path class="f" d="M189 58Q189 63 182 66Q175 65 179 66Q168 68 167 73"/><path class="f" d="M320 49Q327 53 323 61Q331 57 326 61Q335 71 335 74"/><circle class="h" cx="120" cy="48" r="8"/><circle class="k" cx="120" cy="48" r="2.4"/><circle class="h" cx="250" cy="66" r="8"/><circle class="k" cx="250" cy="66" r="2.4"/><circle class="h" cx="400" cy="30" r="8"/><circle class="k" cx="400" cy="30" r="2.4"/></svg>
+      <img src="img/gameplay.webp" width="1000" height="2173" alt="A level in the temperate forest: an oak above ground, its roots reaching into the soil, and glowing network nodes around them. The goal reads: Connect the mother oak to the sapling.">
+    </div>
+    <section class="below" id="about">
+      <h2>You are the fungus</h2>
+      <p>Beneath the forest floor, everything is connected. Trees trade sugar for minerals, water flows through underground channels, and your threads tie it all together.</p>
+      <p>You grow hyphae through the soil, connect to tree roots, distribute nutrients, defend against threats and fruit mushrooms. It is part network-builder, part resource puzzle and part ecosystem simulation.</p>
+      <p>For iPhone and iPad. No ads, no in-app purchases.</p>
+      <p><a class="btn-primary" href="#screenshots">View Screenshots</a></p>
+    </section>
   </div>
 </div>
 
-<!-- ── About ── -->
-<section class="section" id="about">
-  <div class="about-grid">
-    <div class="about-text">
-      <h2 class="section-title" style="text-align:left">What Is Mycelia?</h2>
-      <p>You are a living fungal network. Beneath the forest floor, everything is connected — trees trade sugar for minerals, water flows through underground channels, and mycelial threads weave it all together.</p>
-      <p>In <strong>Mycelia: The Underground Network</strong>, you grow hyphae through the soil, connect to tree roots, distribute nutrients, defend against threats, and fruit beautiful mushrooms — inspired by real mycology, simplified for play.</p>
-      <p>Part organic network-builder, part resource-flow puzzle, part ecosystem simulation. No ads, no in-app purchases — just pure, thoughtful gameplay.</p>
-    </div>
-    <div class="about-image">
-      <img src="screenshots/01_main_menu.png" alt="Mycelia main menu showing the CAMPAIGN, SANDBOX, FIELD JOURNAL, and SETTINGS options" loading="lazy">
-    </div>
+<section class="play" id="features">
+  <h2>How you keep a forest alive</h2>
+  <figure class="guide">
+    <img src="img/guide.webp" width="900" height="1957" loading="lazy" alt="Guide for the first level, First Filaments, with the goal Connect 2 trees, the controls and a step by step quick start">
+    <figcaption>The guide for the first level, which asks you to connect two trees.</figcaption>
+  </figure>
+  <ol class="steps">
+    <li><h3>Grow</h3><p>Tap a glowing node, drag into the soil and release. Your network extends around obstacles, towards resources and tree roots.</p></li>
+    <li><h3>Connect</h3><p>Tap into a root tip to form a mycorrhizal partnership with the tree.</p></li>
+    <li><h3>Distribute</h3><p>Move water, minerals and sugar through transport hyphae, and balance the needs of every tree in the ecosystem.</p></li>
+    <li><h3>Defend</h3><p>Nematodes, competing fungi and environmental threats go after your network. Chemical defenses and structural barriers hold them off.</p></li>
+    <li><h3>Fruit</h3><p>When conditions are right, the network produces mushrooms. There are 9 species, each with its own requirements and rewards.</p></li>
+  </ol>
+</section>
+
+<section class="journal" id="science">
+  <h2>What the Field Journal tells you</h2>
+  <p class="intro">The game is inspired by real mycology and simplified for play. As you progress you unlock journal entries on the real thing, from decomposition to spore dispersal.</p>
+  <div class="entries">
+    <p><b>The Wood Wide Web.</b> Trees share resources through fungal networks. Scientists call it the Wood Wide Web. In Mycelia, you build and manage it.</p>
+    <p><b>Mycorrhizal symbiosis.</b> Real fungi trade phosphorus and water for carbon from tree roots. The connections in the game mirror this exchange.</p>
+    <p><b>Bioluminescence.</b> Some fungi glow in the dark. In the Deep Cave biome, bioluminescent species light your path.</p>
   </div>
 </section>
 
-<!-- ── Features ── -->
-<section class="section" id="features">
-  <h2 class="section-title">Gameplay</h2>
-  <p class="section-subtitle">Five core mechanics inspired by real fungal biology</p>
-  <div class="features-grid">
-    <div class="feature-card">
-      <div class="feature-icon">🌱</div>
-      <h3>Grow</h3>
-      <p>Extend your mycelial network through the soil. Navigate obstacles, find resources, and reach tree root systems with exploratory hyphae.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🔗</div>
-      <h3>Connect</h3>
-      <p>Form mycorrhizal partnerships with trees. Tap into root tips and establish the symbiotic connections that keep the forest alive.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">💧</div>
-      <h3>Distribute</h3>
-      <p>Move water, minerals, and sugar through your network using transport hyphae. Balance the needs of every tree in the ecosystem.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🛡️</div>
-      <h3>Defend</h3>
-      <p>Protect your network from nematodes, competing fungi, and environmental threats. Deploy chemical defenses and structural barriers.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🍄</div>
-      <h3>Fruit</h3>
-      <p>When conditions are right, produce fruiting bodies — mushrooms! Each of the 9 species has unique requirements and rewards.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">📖</div>
-      <h3>Discover</h3>
-      <p>Unlock entries in the Field Journal as you play. Learn real facts about the Wood Wide Web, decomposition, spore dispersal, and more.</p>
-    </div>
+<section class="screens" id="screenshots">
+  <h2>A campaign, or a forest of your own</h2>
+  <p class="intro">The campaign has 60 levels and 15 achievements to earn. In the sandbox you choose the biome, the difficulty and the number of trees yourself.</p>
+  <div class="shots">
+    <figure><img src="img/menu.webp" width="800" height="1738" loading="lazy" alt="Main menu with Campaign, Sandbox, Field Journal and Settings"><figcaption>Main menu</figcaption></figure><figure><img src="img/levels.webp" width="800" height="1738" loading="lazy" alt="Level grid of a biome with 12 levels, star ratings and locks"><figcaption>Level select</figcaption></figure><figure><img src="img/sandbox.webp" width="800" height="1738" loading="lazy" alt="Sandbox setup with biome, difficulty and tree options"><figcaption>Sandbox setup</figcaption></figure>
   </div>
 </section>
 
-<!-- ── Screenshots ── -->
-<section class="section screenshots-section" id="screenshots">
-  <h2 class="section-title">Screenshots</h2>
-  <p class="section-subtitle">Explore the underground world of Mycelia</p>
-  <div class="screenshots-scroll">
-    <div class="screenshot-item">
-      <img src="screenshots/01_main_menu.png" alt="Main menu with Campaign, Sandbox, Field Journal, and Settings" loading="lazy">
-      <div class="screenshot-caption">Main Menu</div>
-    </div>
-    <div class="screenshot-item">
-      <img src="screenshots/02_biome_select.png" alt="Biome selection showing Temperate Forest, Tropical Rainforest, Boreal Taiga, Arid Desert, and Deep Cave" loading="lazy">
-      <div class="screenshot-caption">Biome Selection</div>
-    </div>
-    <div class="screenshot-item">
-      <img src="screenshots/03_level_select.png" alt="Level grid with 12 levels, star ratings, and lock indicators" loading="lazy">
-      <div class="screenshot-caption">Level Select</div>
-    </div>
-    <div class="screenshot-item">
-      <img src="screenshots/04_sandbox.png" alt="Sandbox mode configuration with biome, difficulty, and tree options" loading="lazy">
-      <div class="screenshot-caption">Sandbox Mode</div>
-    </div>
-    <div class="screenshot-item">
-      <img src="screenshots/05_gameplay.png" alt="Tutorial guide showing controls, objectives, and quick start instructions" loading="lazy">
-      <div class="screenshot-caption">Tutorial Guide</div>
-    </div>
-  </div>
+<section class="biomes" id="biomes">
+  <h2>Five biomes, twelve levels each</h2>
+  <div class="band temperate"><h3>Temperate Forest</h3><p>Oak and beech woodlands with moderate rainfall. A balanced introduction to mycorrhizal networks.</p></div>
+  <div class="band tropical"><h3>Tropical Rainforest</h3><p>Dense canopy, rapid decomposition and fierce competition. Resources move fast here.</p></div>
+  <div class="band boreal"><h3>Boreal Taiga</h3><p>Cold conifer forests with acidic soil. Slow growth, scarce nutrients and seasonal frost.</p></div>
+  <div class="band arid"><h3>Arid Desert</h3><p>Extreme heat and scarce water. Only the most adapted species survive beneath the sand.</p></div>
+  <div class="band cave"><h3>Deep Cave</h3><p>No sunlight, no photosynthesis. Bioluminescence guides the way.</p></div>
 </section>
+</main>
 
-<!-- ── Biomes ── -->
-<section class="section" id="biomes">
-  <h2 class="section-title">Five Biomes</h2>
-  <p class="section-subtitle">Each biome brings unique species, resources, and challenges</p>
-  <div class="biomes-grid">
-    <div class="biome-card">
-      <div class="biome-emoji">🌳</div>
-      <h3>Temperate Forest</h3>
-      <p>Oak and beech woodlands with moderate rainfall. A balanced introduction to mycorrhizal networks.</p>
-    </div>
-    <div class="biome-card">
-      <div class="biome-emoji">🌴</div>
-      <h3>Tropical Rainforest</h3>
-      <p>Dense canopy, rapid decomposition, and fierce competition. Resources move fast — so must you.</p>
-    </div>
-    <div class="biome-card">
-      <div class="biome-emoji">🌲</div>
-      <h3>Boreal Taiga</h3>
-      <p>Cold conifer forests with acidic soil. Slow growth, scarce nutrients, and seasonal frost.</p>
-    </div>
-    <div class="biome-card">
-      <div class="biome-emoji">🏜️</div>
-      <h3>Arid Desert</h3>
-      <p>Extreme heat and scarce water. Only the most adapted species survive beneath the sand.</p>
-    </div>
-    <div class="biome-card">
-      <div class="biome-emoji">🕳️</div>
-      <h3>Deep Cave</h3>
-      <p>No sunlight, no photosynthesis. Bioluminescence guides the way in the deepest fungal frontier.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ── Science ── -->
-<section class="section" id="science">
-  <h2 class="section-title">Real Science</h2>
-  <p class="section-subtitle">Inspired by real mycology, simplified for play</p>
-  <div class="features-grid">
-    <div class="feature-card">
-      <div class="feature-icon">🌐</div>
-      <h3>The Wood Wide Web</h3>
-      <p>Trees share resources through fungal networks. Scientists call it the Wood Wide Web — in Mycelia, you build and manage it.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🔬</div>
-      <h3>Mycorrhizal Symbiosis</h3>
-      <p>Real fungi trade phosphorus and water for carbon from tree roots. Every connection in the game mirrors this biological exchange.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">💡</div>
-      <h3>Bioluminescence</h3>
-      <p>Some fungi glow in the dark. In the Deep Cave biome, bioluminescent species light your path through total darkness.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ── Footer ── -->
 <footer class="site-footer">
   <div class="footer-inner">
     <ul class="footer-links">
